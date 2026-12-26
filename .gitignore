@@ -19,3 +19,12 @@ config/master.key
 finance-api/tmp/
 finance-api/storage/*.sqlite3-shm
 finance-api/storage/*.sqlite3-wal
+finance-api/storage/*.sqlite3
+finance-api/storage/*.sqlite3-*
+
+# Local credentials and database exports
+.env
+.env.*
+!.env.example
+*.dump
+*.backup

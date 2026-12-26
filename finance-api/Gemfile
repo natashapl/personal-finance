@@ -5,7 +5,7 @@ gem "rails", "~> 8.1.2"
 # Use sqlite3 for development and test
 gem "sqlite3", ">= 2.1", groups: [:development, :test]
 
-# Use PostgreSQL in production (Supabase)
+# Use PostgreSQL in production
 gem "pg", "~> 1.5", group: :production
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
